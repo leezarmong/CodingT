@@ -16,7 +16,8 @@ public class Multiplication {
 
 	public static void main(String[] args) {
 
-		int num1, num2;
+		int num1 = 0;
+		int num2 = 0;
 		int ans;
 
 		Scanner scan = new Scanner(System.in);
